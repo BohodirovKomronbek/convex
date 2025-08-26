@@ -1,0 +1,130 @@
+.footer {
+  background-color: #f9f9f9;
+  color: #303030;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .footer_top {
+    border-bottom: 1px solid #e0e0e0;
+    padding: 20px 0;
+
+    .footer_menu {
+      display: flex;
+      gap: 25px;
+      flex-wrap: wrap;
+
+      a {
+        color: #303030;
+        text-decoration: none;
+        &:hover {
+          color: #46c578;
+        }
+      }
+    }
+
+    .footer_contacts {
+      text-align: right;
+
+      span {
+        display: block;
+        font-size: 12px;
+        color: #8c8c8c;
+      }
+
+      strong {
+        display: block;
+        font-weight: 600;
+      }
+    }
+  }
+
+  .footer_bottom {
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    font-size: 12px;
+    color: #8c8c8c;
+
+    p {
+      margin: 0;
+    }
+
+    .footer_links {
+      display: flex;
+      gap: 15px;
+
+      a {
+        color: #8c8c8c;
+        text-decoration: none;
+        &:hover {
+          color: #46c578;
+        }
+      }
+    }
+
+    .footer_social {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      a {
+        color: #303030;
+        font-size: 16px;
+      }
+
+      .age {
+        display: inline-block;
+        border: 1px solid #303030;
+        border-radius: 50%;
+        width: 24px;
+        height: 24px;
+        text-align: center;
+        line-height: 22px;
+        font-size: 12px;
+        font-weight: bold;
+      }
+    }
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer .container {
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .footer_top {
+    .footer_menu {
+      flex-direction: column;
+      gap: 10px;
+    }
+    .footer_contacts {
+      text-align: left;
+      margin-top: 10px;
+    }
+  }
+
+  .footer_bottom {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+
+    .footer_links {
+      flex-direction: column;
+      gap: 5px;
+    }
+  }
+}
